@@ -1,0 +1,135 @@
+{
+  "fetch_utc": "2026-12-18T20:16:13Z",
+  "requested_start_date": "2015-01-01",
+  "panel_start_date": "2015-01-02",
+  "panel_end_date": "2026-12-16",
+  "panel_observations": 3045,
+  "usdcad_observations": 2536,
+  "usdcad_start_date": "2017-01-03",
+  "usdcad_end_date": "2026-12-16",
+  "credit_oas_observations": 762,
+  "credit_oas_start_date": "2023-12-19",
+  "credit_oas_end_date": "2026-12-16",
+  "holiday_alignment_rule": "Weekdays where at least one of GoC 10Y or UST 10Y is observed; max 3-business-day forward-fill for US/Canada holiday offsets; zero backfilling for partial-history series (FXUSDCAD, ICE BofA OAS).",
+  "series": {
+    "goc_2y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.2YR.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "goc_3y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.3YR.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "goc_5y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.5YR.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "goc_7y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.7YR.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "goc_10y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.10YR.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "goc_30y": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "BD.CDN.LONG.DQ.YLD",
+      "raw_observations": 2984,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "boc_target": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "V39079",
+      "raw_observations": 3107,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-17"
+    },
+    "usdcad": {
+      "source": "Bank of Canada Valet API",
+      "series_id": "FXUSDCAD",
+      "raw_observations": 2485,
+      "first_date": "2017-01-03",
+      "last_date": "2026-12-17"
+    },
+    "ust_2y": {
+      "source": "FRED API",
+      "series_id": "DGS2",
+      "raw_observations": 2990,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "ust_5y": {
+      "source": "FRED API",
+      "series_id": "DGS5",
+      "raw_observations": 2990,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "ust_10y": {
+      "source": "FRED API",
+      "series_id": "DGS10",
+      "raw_observations": 2990,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "ust_30y": {
+      "source": "FRED API",
+      "series_id": "DGS30",
+      "raw_observations": 2990,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "effr": {
+      "source": "FRED API",
+      "series_id": "EFFR",
+      "raw_observations": 3004,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-17"
+    },
+    "us_10y_breakeven": {
+      "source": "FRED API",
+      "series_id": "T10YIE",
+      "raw_observations": 2991,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-17"
+    },
+    "us_10y_real": {
+      "source": "FRED API",
+      "series_id": "DFII10",
+      "raw_observations": 2990,
+      "first_date": "2015-01-02",
+      "last_date": "2026-12-16"
+    },
+    "us_ig_oas": {
+      "source": "FRED API",
+      "series_id": "BAMLC0A0CM",
+      "raw_observations": 785,
+      "first_date": "2023-12-19",
+      "last_date": "2026-12-17"
+    },
+    "us_hy_oas": {
+      "source": "FRED API",
+      "series_id": "BAMLH0A0HYM2",
+      "raw_observations": 786,
+      "first_date": "2023-12-19",
+      "last_date": "2026-12-17"
+    }
+  }
+}

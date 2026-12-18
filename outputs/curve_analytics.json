@@ -1,0 +1,203 @@
+{
+  "nelson_siegel": {
+    "goc": {
+      "lambda": 0.426243,
+      "observations": 3045,
+      "pooled_rmse_bps": 3.28,
+      "mean_daily_rmse_bps": 2.87,
+      "median_daily_rmse_bps": 2.69,
+      "p95_daily_rmse_bps": 5.7,
+      "latest_date": "2026-12-16",
+      "latest_beta0_level": 4.243,
+      "latest_beta1_slope": -0.824,
+      "latest_beta2_curvature": -2.153,
+      "mean_abs_error_by_tenor_bps": {
+        "goc_2y": 2.05,
+        "goc_3y": 3.32,
+        "goc_5y": 2.75,
+        "goc_7y": 2.07,
+        "goc_10y": 3.19,
+        "goc_30y": 1.41
+      }
+    },
+    "ust": {
+      "lambda": 0.344499,
+      "observations": 3045,
+      "pooled_rmse_bps": 2.1,
+      "mean_daily_rmse_bps": 1.75,
+      "median_daily_rmse_bps": 1.6,
+      "p95_daily_rmse_bps": 3.86,
+      "latest_date": "2026-12-16",
+      "latest_beta0_level": 5.523,
+      "latest_beta1_slope": -0.572,
+      "latest_beta2_curvature": -1.794,
+      "mean_abs_error_by_tenor_bps": {
+        "ust_2y": 0.65,
+        "ust_5y": 2.25,
+        "ust_10y": 2.45,
+        "ust_30y": 0.85
+      }
+    }
+  },
+  "pca": {
+    "goc": {
+      "observations": 2923,
+      "variance_explained_pct": [
+        90.02,
+        7.36,
+        1.3,
+        0.51,
+        0.47,
+        0.35
+      ],
+      "pc1_level_pct": 90.02,
+      "pc2_slope_pct": 7.36,
+      "pc3_curvature_pct": 1.3,
+      "pc1_to_pc3_cumulative_pct": 98.68,
+      "loadings": {
+        "PC1": {
+          "goc_2y": 0.3759,
+          "goc_3y": 0.3884,
+          "goc_5y": 0.4396,
+          "goc_7y": 0.4477,
+          "goc_10y": 0.4375,
+          "goc_30y": 0.3504
+        },
+        "PC2": {
+          "goc_2y": -0.5186,
+          "goc_3y": -0.4557,
+          "goc_5y": -0.0774,
+          "goc_7y": 0.0887,
+          "goc_10y": 0.3305,
+          "goc_30y": 0.6327
+        },
+        "PC3": {
+          "goc_2y": -0.3736,
+          "goc_3y": -0.2508,
+          "goc_5y": 0.3425,
+          "goc_7y": 0.4422,
+          "goc_10y": 0.2632,
+          "goc_30y": -0.6445
+        }
+      },
+      "eigenvalues_bps2": [
+        124.3733,
+        10.1662,
+        1.7911,
+        0.6995,
+        0.6447,
+        0.4829
+      ]
+    },
+    "ust": {
+      "observations": 2934,
+      "variance_explained_pct": [
+        86.72,
+        11.32,
+        1.55,
+        0.42
+      ],
+      "pc1_level_pct": 86.72,
+      "pc2_slope_pct": 11.32,
+      "pc3_curvature_pct": 1.55,
+      "pc1_to_pc3_cumulative_pct": 99.58,
+      "loadings": {
+        "PC1": {
+          "ust_2y": 0.4639,
+          "ust_5y": 0.5515,
+          "ust_10y": 0.5264,
+          "ust_30y": 0.4511
+        },
+        "PC2": {
+          "ust_2y": -0.6816,
+          "ust_5y": -0.2106,
+          "ust_10y": 0.2657,
+          "ust_30y": 0.6484
+        },
+        "PC3": {
+          "ust_2y": -0.5559,
+          "ust_5y": 0.6206,
+          "ust_10y": 0.2586,
+          "ust_30y": -0.4888
+        }
+      },
+      "eigenvalues_bps2": [
+        96.101,
+        12.5439,
+        1.7142,
+        0.4641
+      ]
+    }
+  },
+  "divergence": {
+    "latest_date": "2026-12-16",
+    "boc_fed_spread_bps": {
+      "latest": -139.0,
+      "mean": -30.65,
+      "std": 63.08,
+      "min": -164.0,
+      "min_date": "2025-11-28",
+      "max": 92.0,
+      "max_date": "2022-07-14"
+    },
+    "goc_ust_2y_spread_bps": {
+      "latest": -158.0,
+      "mean": -39.97,
+      "std": 47.55,
+      "min": -170.0,
+      "min_date": "2025-02-03",
+      "max": 60.0,
+      "max_date": "2021-10-29"
+    },
+    "goc_ust_10y_spread_bps": {
+      "latest": -132.0,
+      "mean": -57.06,
+      "std": 34.95,
+      "min": -158.0,
+      "min_date": "2025-02-03",
+      "max": 35.0,
+      "max_date": "2022-07-01"
+    },
+    "goc_2s10s_bps": {
+      "latest": 45.0,
+      "mean": 30.63,
+      "std": 58.5,
+      "min": -132.0,
+      "min_date": "2023-06-30",
+      "max": 134.0,
+      "max_date": "2021-03-18"
+    },
+    "ust_2s10s_bps": {
+      "latest": 19.0,
+      "mean": 47.72,
+      "std": 60.99,
+      "min": -108.0,
+      "min_date": "2023-07-03",
+      "max": 177.0,
+      "max_date": "2015-06-26"
+    },
+    "real_vs_breakeven_10y": {
+      "observations": 2934,
+      "real_yield_variance_share_pct": 75.03,
+      "breakeven_variance_share_pct": 24.97,
+      "identity_residual_mean_bps": 0.0,
+      "latest_real_yield_pct": 2.81,
+      "latest_breakeven_pct": 2.09,
+      "latest_nominal_10y_pct": 4.9
+    },
+    "usdcad_vs_2y_spread": {
+      "start_date": "2017-01-03",
+      "end_date": "2026-12-16",
+      "observations": 2536,
+      "level_corr": -0.7405,
+      "level_r2": 0.5484,
+      "level_slope_per_100bps": -0.0768,
+      "level_tstat": -55.47,
+      "chg_20d_observations": 2516,
+      "chg_20d_corr": -0.4687,
+      "chg_20d_r2": 0.2197,
+      "chg_20d_beta_pct_per_100bps": -6.03,
+      "chg_20d_tstat": -26.6
+    }
+  }
+}
