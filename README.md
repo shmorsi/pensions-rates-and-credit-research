@@ -1,5 +1,14 @@
 # North American Rates & Credit Lab
 
+## Investment Conviction Summary
+
+- **Investment question:** How do Canada–US sovereign yield curves decompose across level, slope, and curvature, how tightly does the 2Y sovereign spread anchor USD/CAD, and do strictly causal walk-forward rates and credit rules survive transaction costs?
+- **Stated view:** Historic BoC–Fed policy divergence has pushed GoC–UST 2Y and 10Y discounts to deep levels tightly correlated with USD/CAD, while US 10Y nominal yield variance is driven predominantly by real TIPS yields. In strictly causal walk-forward tests net of costs, **GoC 2s10s steepening (Sharpe 0.42 vs. −0.16 static)** and **US HY drawdown overlays (max DD −3.08% vs. −6.38%, Sharpe 0.70 vs. 0.68 at lower total return +5.83% vs. +7.94%)** add risk-control value, whereas **UST 10Y duration timing (Sharpe 0.04)** and **US IG credit timing (Sharpe 0.23 vs. 0.55 B&H, +0.76% vs. +2.40%)** show that high turnover erodes excess carry in tight-spread regimes.
+- **Evidence:** 17 live daily series from Bank of Canada Valet and FRED (2015–2026, 3,045 business days); Diebold–Li Nelson–Siegel fits (mean daily RMSE 2.87 bps GoC, 1.75 bps UST); PCA (>98.6% variance explained); 44/44 automated tests passing.
+- **Key risks:** Transaction-cost drag on high-turnover overlays, short 2024–2026 credit OAS sample (741 days without a full recession), and BoC–Fed reaction-function shifts.
+- **What would change the view (invalidation):** BoC–Fed spread convergence driven by Canadian productivity recovery, or a recessionary widening in HY/IG OAS >200 bps testing out-of-sample overlay resilience.
+
+
 Quantitative fixed-income research pipeline modeling **Government of Canada (GoC)** and **US Treasury (UST)** sovereign yield curves, Canada–US central-bank divergence, real-yield vs. breakeven decomposition, and strictly out-of-sample walk-forward rates & credit strategies—powered 100% by live **Bank of Canada Valet API** and **FRED API** data.
 
 > **Research Note PDF:** [`outputs/North_American_Rates_Credit_Research_Note.pdf`](outputs/North_American_Rates_Credit_Research_Note.pdf)
