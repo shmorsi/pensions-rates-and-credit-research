@@ -1,0 +1,231 @@
+{
+  "market_anchors": {
+    "fetch_utc": "2026-12-22T02:50:39Z",
+    "boc_policy_rate": {
+      "series": "V39079",
+      "date": "2026-12-07",
+      "value": 2.5
+    },
+    "goc_10y": {
+      "series": "BD.CDN.10YR.DQ.YLD",
+      "date": "2026-12-07",
+      "value": 3.75
+    },
+    "goc_long": {
+      "series": "BD.CDN.LONG.DQ.YLD",
+      "date": "2026-12-07",
+      "value": 4.13
+    },
+    "ust_10y": {
+      "series": "DGS10",
+      "date": "2026-12-18",
+      "value": 4.98
+    },
+    "ust_10y_real": {
+      "series": "DFII10",
+      "date": "2026-12-18",
+      "value": 2.84
+    },
+    "usdcad": {
+      "series": "DEXCAUS",
+      "date": "2026-12-18",
+      "value": 1.4418
+    },
+    "us_hy_oas": {
+      "series": "BAMLH0A0HYM2",
+      "date": "2026-12-18",
+      "value": 3.65
+    }
+  },
+  "fund_profile": {
+    "aum_cad_bn": 100.0,
+    "liabilities_cad_bn": 92.6,
+    "initial_funded_ratio_pct": 108.0,
+    "liability_duration_yrs": 15.2,
+    "return_objective_pct": 6.2
+  },
+  "assets": [
+    {
+      "name": "Global Public Equities",
+      "code": "EQ",
+      "exp_ret_pct": 8.05,
+      "vol_pct": 15.5,
+      "policy_w_pct": 24.0,
+      "ref_w_pct": 65.0,
+      "risk_contrib_pct": 35.8,
+      "liq_tier": 1
+    },
+    {
+      "name": "Private Equity",
+      "code": "PE",
+      "exp_ret_pct": 10.05,
+      "vol_pct": 19.5,
+      "policy_w_pct": 14.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 25.7,
+      "liq_tier": 3
+    },
+    {
+      "name": "Core Infrastructure",
+      "code": "INFRA",
+      "exp_ret_pct": 7.85,
+      "vol_pct": 11.0,
+      "policy_w_pct": 15.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 12.9,
+      "liq_tier": 3
+    },
+    {
+      "name": "Core Real Estate",
+      "code": "RE",
+      "exp_ret_pct": 6.95,
+      "vol_pct": 10.5,
+      "policy_w_pct": 9.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 6.6,
+      "liq_tier": 3
+    },
+    {
+      "name": "Private Credit",
+      "code": "PC",
+      "exp_ret_pct": 8.15,
+      "vol_pct": 9.5,
+      "policy_w_pct": 10.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 7.5,
+      "liq_tier": 3
+    },
+    {
+      "name": "Nominal Sovereign Bonds (LDI)",
+      "code": "NOM",
+      "exp_ret_pct": 4.33,
+      "vol_pct": 11.5,
+      "policy_w_pct": 16.0,
+      "ref_w_pct": 35.0,
+      "risk_contrib_pct": 7.5,
+      "liq_tier": 1
+    },
+    {
+      "name": "Inflation-Linked Bonds (RRB/TIPS)",
+      "code": "ILB",
+      "exp_ret_pct": 5.04,
+      "vol_pct": 9.5,
+      "policy_w_pct": 8.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 3.9,
+      "liq_tier": 1
+    },
+    {
+      "name": "Cash & Collateral Buffer",
+      "code": "CASH",
+      "exp_ret_pct": 2.5,
+      "vol_pct": 1.0,
+      "policy_w_pct": 4.0,
+      "ref_w_pct": 0.0,
+      "risk_contrib_pct": 0.0,
+      "liq_tier": 1
+    }
+  ],
+  "policy_saa": {
+    "exp_ret_pct": 7.15,
+    "vol_pct": 9.02,
+    "sharpe": 0.52,
+    "duration_yrs": 4.66,
+    "surplus_vol_pct": 10.82,
+    "illiquid_pct": 48.0,
+    "risk_contrib_pct": [
+      35.8,
+      25.7,
+      12.9,
+      6.6,
+      7.5,
+      7.5,
+      3.9,
+      0.0
+    ]
+  },
+  "reference_65_35": {
+    "exp_ret_pct": 6.75,
+    "vol_pct": 11.03,
+    "sharpe": 0.38,
+    "duration_yrs": 5.77,
+    "surplus_vol_pct": 11.54,
+    "illiquid_pct": 0.0,
+    "risk_contrib_pct": [
+      85.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      15.0,
+      0.0,
+      0.0
+    ]
+  },
+  "tracking_error_bps": 431,
+  "fx_hedging": [
+    {
+      "hedge_ratio_pct": 0,
+      "total_fund_vol_pct": 8.25,
+      "fx_margin_call_10pct_cad_drop_bn": 0.0
+    },
+    {
+      "hedge_ratio_pct": 25,
+      "total_fund_vol_pct": 8.37,
+      "fx_margin_call_10pct_cad_drop_bn": 0.88
+    },
+    {
+      "hedge_ratio_pct": 50,
+      "total_fund_vol_pct": 8.54,
+      "fx_margin_call_10pct_cad_drop_bn": 1.75
+    },
+    {
+      "hedge_ratio_pct": 75,
+      "total_fund_vol_pct": 8.76,
+      "fx_margin_call_10pct_cad_drop_bn": 2.62
+    },
+    {
+      "hedge_ratio_pct": 100,
+      "total_fund_vol_pct": 9.02,
+      "fx_margin_call_10pct_cad_drop_bn": 3.5
+    }
+  ],
+  "stress_tests": [
+    {
+      "scenario": "2022 LDI-Style Rapid Rate Spike (+200 bps)",
+      "policy_ret_pct": -12.2,
+      "ref_ret_pct": -17.8,
+      "liab_chg_pct": -22.0,
+      "policy_funded_ratio_pct": 121.5,
+      "ref_funded_ratio_pct": 113.7,
+      "policy_aum_chg_bn": -12.2
+    },
+    {
+      "scenario": "2008 GFC Equity Crash (-40% EQ, -150 bps Rates)",
+      "policy_ret_pct": -13.8,
+      "ref_ret_pct": -18.3,
+      "liab_chg_pct": 20.0,
+      "policy_funded_ratio_pct": 77.6,
+      "ref_funded_ratio_pct": 73.5,
+      "policy_aum_chg_bn": -13.8
+    },
+    {
+      "scenario": "1970s Stagflation (+300 bps CPI, +150 bps Rates)",
+      "policy_ret_pct": -9.5,
+      "ref_ret_pct": -19.7,
+      "liab_chg_pct": -8.0,
+      "policy_funded_ratio_pct": 106.2,
+      "ref_funded_ratio_pct": 94.3,
+      "policy_aum_chg_bn": -9.5
+    },
+    {
+      "scenario": "US\u2013China Geopolitical Supply Shock",
+      "policy_ret_pct": -12.3,
+      "ref_ret_pct": -19.1,
+      "liab_chg_pct": -6.0,
+      "policy_funded_ratio_pct": 100.7,
+      "ref_funded_ratio_pct": 93.0,
+      "policy_aum_chg_bn": -12.3
+    }
+  ]
+}

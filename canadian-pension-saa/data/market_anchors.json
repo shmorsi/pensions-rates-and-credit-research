@@ -1,0 +1,38 @@
+{
+  "fetch_utc": "2026-12-22T02:50:39Z",
+  "boc_policy_rate": {
+    "series": "V39079",
+    "date": "2026-12-07",
+    "value": 2.5
+  },
+  "goc_10y": {
+    "series": "BD.CDN.10YR.DQ.YLD",
+    "date": "2026-12-07",
+    "value": 3.75
+  },
+  "goc_long": {
+    "series": "BD.CDN.LONG.DQ.YLD",
+    "date": "2026-12-07",
+    "value": 4.13
+  },
+  "ust_10y": {
+    "series": "DGS10",
+    "date": "2026-12-18",
+    "value": 4.98
+  },
+  "ust_10y_real": {
+    "series": "DFII10",
+    "date": "2026-12-18",
+    "value": 2.84
+  },
+  "usdcad": {
+    "series": "DEXCAUS",
+    "date": "2026-12-18",
+    "value": 1.4418
+  },
+  "us_hy_oas": {
+    "series": "BAMLH0A0HYM2",
+    "date": "2026-12-18",
+    "value": 3.65
+  }
+}
