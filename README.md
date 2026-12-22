@@ -15,6 +15,20 @@ Quantitative fixed-income research pipeline modeling **Government of Canada (GoC
 
 ---
 
+## For a rates or strats reader: decision, out-of-sample evidence, limitations
+
+Signals use data through the prior close, trade the next day, and pay explicit transaction costs. Each rule is compared with the passive position it would replace.
+
+| Decision | Out-of-sample walk-forward result, net of costs | Reading |
+|---|---|---|
+| Trade the GoC 2s10s curve actively instead of holding a static steepener? | Active DV01-neutral rule: +11.51% total, Sharpe 0.42, max drawdown -3.97%. Static steepener: -8.37%, Sharpe -0.16, max drawdown -19.11%. | The active rule added value and cut the drawdown. This is the strongest rates result in the lab. |
+| Trade the UST 2s10s curve actively? | Active: +4.06%, Sharpe 0.14. Static: -13.77%, Sharpe -0.24. | Better than the static position, but the Sharpe ratio is low. |
+| Time 10-year Treasury duration? | Timing: +30.28%, Sharpe 0.04, max drawdown -12.29%. Buy and hold: +10.83%, Sharpe -0.15, max drawdown -27.01%. | Higher total return and a smaller drawdown, but a Sharpe ratio near zero: not a reliable source of risk-adjusted return. |
+| Overlay a credit regime rule on US high yield? | Overlay: +5.83%, Sharpe 0.70, max drawdown -3.08%. Buy and hold: +7.94%, Sharpe 0.68, max drawdown -6.38%. | Lower return for roughly half the drawdown and a similar Sharpe ratio: a risk-control choice, not extra return. |
+| Overlay the same rule on US investment grade? | Overlay: +0.76%, Sharpe 0.23. Buy and hold: +2.40%, Sharpe 0.55. | The overlay lost to buy and hold. Do not use it for IG. |
+
+**Limitations that bear on the decision.** The credit samples cover 2024-2026 only (741 days, no full recession); the backtests do not report significance tests for the Sharpe differences; and turnover costs weigh on the timing rules. Curve and FX relationships are associations, not causal estimates.
+
 ## Verified Headline Results (2015-01-02 to 2026-12-16)
 
 - **Live Dataset:** `3,045` daily sovereign trading days across `17` live BoC Valet & FRED series (`2,536` USD/CAD days from `2017-01-03`; `762` US IG/HY OAS days from `2023-12-19`).
